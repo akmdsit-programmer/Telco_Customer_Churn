@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+models/*.pkl
+mlruns/
+*.log
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+*.db
+*.db-shm
+*.db-wal
